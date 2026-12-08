@@ -1,0 +1,6 @@
+{
+  "name": "CO.SO — Cocktails & Socials",
+  "description": "Contemporary rooftop dining, handcrafted mixology, and social lounge on the 8th floor of Mount Road, Mohan Nagar, Nagpur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

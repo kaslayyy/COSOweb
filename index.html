@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CO.SO — Cocktails &amp; Socials | Rooftop Dining &amp; Lounge, Nagpur</title>
+    <meta
+      name="description"
+      content="CO.SO (Cocktails & Socials) is a contemporary luxury dining and cocktail destination on the 8th floor of Mount Road, Mohan Nagar, Nagpur — featuring indoor dining, an open-air sky terrace, and private dining."
+    />
+    <meta property="og:title" content="CO.SO — Cocktails & Socials | Nagpur" />
+    <meta
+      property="og:description"
+      content="Contemporary organic interiors, handcrafted mixology, Pan-Asian & Modern Indian gastronomy above the Nagpur skyline."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Top Navigation Bar (3-Zone Layout) -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-wordmark">CO.SO</a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">Story</a>
+          <a href="#spaces" class="nav-link">Spaces</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-primary open-reserve-btn" data-space="terrace">
+            Reserve a Table
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" hidden>
+      <nav class="mobile-nav-links">
+        <a href="#about" class="mobile-nav-link">Story</a>
+        <a href="#spaces" class="mobile-nav-link">Spaces</a>
+        <a href="#menu" class="mobile-nav-link">Menu</a>
+        <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="#reviews" class="mobile-nav-link">Reviews</a>
+        <a href="#contact" class="mobile-nav-link">Visit &amp; Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p class="mobile-address">8th Floor, Sardar, Plot No. 8, Mount Rd, Mohan Nagar, Nagpur</p>
+        <button type="button" class="btn btn-primary btn-full open-reserve-btn" data-space="terrace">
+          Reserve a Table
+        </button>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-stage">
+          <div class="hero-media-wrap" id="hero-parallax">
+            <img
+              src="./assets/aistudio/IMG_6339_208bee12.jpeg"
+              alt="CO.SO 8th-floor rooftop sky terrace at twilight with illuminated lotus canopy, spiral staircase, and candlelit tables overlooking Nagpur"
+              class="hero-image"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div class="hero-scrim-vertical" aria-hidden="true"></div>
+          <div class="hero-scrim-horizontal" aria-hidden="true"></div>
+
+          <div class="container hero-content">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <span>Cocktails &amp; Socials</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>8th Floor, Mount Road, Nagpur</span>
+              </p>
+
+              <h1 class="hero-title">
+                Elevated dining, botanical cocktails &amp; skyline socials.
+              </h1>
+
+              <p class="hero-subtitle">
+                Eight floors above Mohan Nagar, CO.SO brings together natural timber, honed stone,
+                handcrafted mixology, and open-air terrace hospitality.
+              </p>
+
+              <div class="hero-cta-group">
+                <button type="button" class="btn btn-primary btn-lg open-reserve-btn" data-space="terrace">
+                  Reserve a Table
+                </button>
+                <a href="#menu" class="hero-text-link">
+                  <span>Explore the Menu</span>
+                  <span aria-hidden="true">&searr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architectural Info Strip -->
+        <div class="hero-info-strip">
+          <div class="container info-strip-grid">
+            <div class="info-cell">
+              <span class="info-label">Destination</span>
+              <a
+                href="https://share.google/7zByKP5f6Mawu7xJO"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="info-value info-link"
+              >
+                8th Floor, Mohan Nagar, Nagpur
+              </a>
+            </div>
+            <div class="info-cell info-cell-bordered">
+              <span class="info-label">Opening Hours</span>
+              <span class="info-value tabular-nums">12:30 PM &ndash; 12:30 AM Daily</span>
+            </div>
+            <div class="info-cell info-cell-bordered">
+              <span class="info-label">Environments</span>
+              <span class="info-value">Indoor &middot; Sky Terrace &middot; Private Salon</span>
+            </div>
+            <div class="info-cell info-cell-bordered">
+              <span class="info-label">Guest Rating</span>
+              <span class="info-value tabular-nums">4.7 / 5 &middot; 1,200+ verified guest ratings</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Marquee Strip -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item">Handcrafted Mixology</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Open-Air Sky Terrace</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Indoor Dining Room</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Private Dining Salon</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Pan-Asian &amp; Modern Indian</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Natural Wood, Stone &amp; Brass</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">8th Floor, Mount Road, Nagpur</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Handcrafted Mixology</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Open-Air Sky Terrace</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Indoor Dining Room</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Private Dining Salon</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Pan-Asian &amp; Modern Indian</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">Natural Wood, Stone &amp; Brass</span><span class="marquee-dot">&middot;</span>
+          <span class="marquee-item">8th Floor, Mount Road, Nagpur</span><span class="marquee-dot">&middot;</span>
+        </div>
+      </div>
+
+      <!-- About / Story Section -->
+      <section id="about" class="section-light reveal-on-scroll">
+        <div class="container about-grid">
+          <div class="about-narrative">
+            <div>
+              <p class="section-kicker">The Philosophy &middot; Cocktails &amp; Socials</p>
+              <h2 class="section-title">
+                Where organic warmth meets the stillness of the eighth floor.
+              </h2>
+
+              <div class="prose-stack">
+                <p>
+                  Born as an experience-led hospitality destination in the heart of Nagpur, CO.SO
+                  reimagines contemporary dining by trading crowded neon lounges for tactile calm.
+                  Every surface tells a quiet material story: fluted walnut, honed travertine stone,
+                  textured limewash plaster, and brushed brass fixtures.
+                </p>
+                <p>
+                  Lush indoor botanicals and terrace greenery bridge the boundary between urban
+                  architecture and garden tranquillity. Whether you arrive for an unhurried dinner,
+                  sunset aperitifs on the sky deck, or late-evening conversations over clarified
+                  cocktails, the space shifts effortlessly with the night.
+                </p>
+              </div>
+            </div>
+
+            <div class="metrics-row">
+              <div>
+                <p class="metric-number tabular-nums">8th</p>
+                <p class="metric-caption">Floor Skyline Vantage on Mount Rd</p>
+              </div>
+              <div>
+                <p class="metric-number tabular-nums">03</p>
+                <p class="metric-caption">Distinct Dining &amp; Social Zones</p>
+              </div>
+              <div>
+                <p class="metric-number tabular-nums">12h</p>
+                <p class="metric-caption">Daily Kitchen &amp; Bar Service</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="about-figure">
+            <div class="image-frame aspect-3-4">
+              <img
+                src="./assets/aistudio/IMG_6344_6e5b9dd1.jpeg"
+                alt="Candlelit evening table at CO.SO with skewered tikka plates, brass bowls, and cucumber-garnished botanical cocktail on a Co.So coaster"
+                class="cover-image hover-zoom"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="figure-caption">
+              <span>Candlelit rattan table &amp; botanical pour</span>
+              <span class="caption-accent">Mohan Nagar, Nagpur</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Spaces Section -->
+      <section id="spaces" class="section-stone reveal-on-scroll">
+        <div class="container">
+          <div class="section-header-split">
+            <div>
+              <p class="section-kicker">Spaces &amp; Hospitality</p>
+              <h2 class="section-title">Three distinct atmospheres under one roof.</h2>
+            </div>
+            <p class="section-lead">
+              Choose your preferred cadence for the evening&mdash;from candlelit indoor banquettes
+              to the open-air rooftop deck and our intimate private salon.
+            </p>
+          </div>
+
+          <div class="tab-bar" role="tablist" aria-label="Dining environments" id="space-tabs">
+            <button type="button" role="tab" aria-selected="true" class="space-tab is-active" data-space-tab="indoor">
+              <span class="tab-index tabular-nums">01.</span> Indoor Dining Room
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="space-tab" data-space-tab="terrace">
+              <span class="tab-index tabular-nums">02.</span> Outdoor Sky Terrace
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="space-tab" data-space-tab="private">
+              <span class="tab-index tabular-nums">03.</span> Private Dining Salon
+            </button>
+          </div>
+
+          <div class="space-showcase" id="space-showcase">
+            <div class="space-media">
+              <div class="image-frame aspect-3-2 fill-desktop">
+                <img
+                  id="space-image"
+                  src="./assets/aistudio/IMG_6341_2e3a72a8.jpeg"
+                  alt="CO.SO indoor dining room featuring curved walnut chairs, round marble table, slatted wood shelving, and hanging greenery chandelier"
+                  class="cover-image hover-zoom"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+
+            <div class="space-card">
+              <div>
+                <div class="space-meta" id="space-meta">
+                  <span class="meta-index tabular-nums">01</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Up to 56 Guests</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Warm &middot; Contemporary Organic</span>
+                </div>
+
+                <h3 class="space-name" id="space-name">Indoor Dining Room</h3>
+                <p class="space-tagline" id="space-tagline">
+                  Natural wood, marble tables &amp; sunlit botanical warmth
+                </p>
+                <p class="space-description" id="space-description">
+                  Framed by curved walnut armchairs, veined marble tables, slatted wood shelving,
+                  and a lush greenery chandelier opening onto the terrace. Designed for unhurried
+                  lunches, date nights, and attentive table service.
+                </p>
+
+                <ul class="space-highlights" id="space-highlights">
+                  <li>Curved natural timber seating &amp; veined stone tables</li>
+                  <li>Backlit slatted shelves &amp; botanical brass chandelier</li>
+                  <li>Seamless indoor-to-terrace daylight flow</li>
+                </ul>
+              </div>
+
+              <div class="space-card-footer">
+                <span class="space-hours-note">Available daily &middot; Lunch to Midnight</span>
+                <button
+                  type="button"
+                  id="book-active-space-btn"
+                  class="btn btn-dark open-reserve-btn"
+                  data-space="indoor"
+                >
+                  <span>Book This Space</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="section-dark reveal-on-scroll">
+        <div class="container">
+          <div class="menu-header">
+            <div class="menu-header-top">
+              <div>
+                <p class="section-kicker kicker-brass">
+                  Culinary &amp; Mixology &middot; Approx. &#8377;2,500 &ndash; &#8377;3,000 for two
+                </p>
+                <h2 class="section-title title-light">
+                  The CO.SO Menu &mdash; plates, sushi &amp; botanical pours.
+                </h2>
+              </div>
+
+              <div class="menu-controls-right">
+                <div class="dietary-toggle" role="group" aria-label="Dietary filter">
+                  <button type="button" class="dietary-btn is-active" data-dietary="all">
+                    All Selections
+                  </button>
+                  <button type="button" class="dietary-btn" data-dietary="veg">
+                    Vegetarian Only
+                  </button>
+                </div>
+
+                <a
+                  href="http://zoma.to/r/21275972"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-brass"
+                >
+                  <span>Live on Zomato</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="menu-tab-bar" role="tablist" aria-label="Menu categories" id="menu-tabs">
+              <button type="button" role="tab" aria-selected="true" class="menu-tab is-active" data-menu-tab="cocktails">
+                Cocktails &amp; Bar
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="menu-tab" data-menu-tab="small-plates">
+                Small Plates &amp; Bowls
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="menu-tab" data-menu-tab="sushi-bao">
+                Sushi, Bao &amp; Dimsum
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="menu-tab" data-menu-tab="pizza-pasta">
+                Pizza, Pasta &amp; Burgers
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="menu-tab" data-menu-tab="mains">
+                Mains &amp; Biryani
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="menu-tab" data-menu-tab="desserts">
+                Desserts
+              </button>
+            </div>
+          </div>
+
+          <div class="menu-split">
+            <div class="menu-visual-col">
+              <div class="image-frame aspect-4-5 fill-desktop border-brass">
+                <img
+                  id="menu-category-image"
+                  src="./assets/aistudio/IMG_6342_cdc1bdb8.jpeg"
+                  alt="Handcrafted citrus coupe cocktail paired with steamed bamboo dimsum and pesto skewers at CO.SO"
+                  class="cover-image hover-zoom"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+
+              <div class="menu-visual-footer">
+                <div>
+                  <p class="menu-cat-title" id="menu-cat-title">Cocktails &amp; Bar</p>
+                  <p class="menu-cat-subtitle" id="menu-cat-subtitle">
+                    Handcrafted signature infusions, classics &amp; zero-proof pours
+                  </p>
+                </div>
+                <button type="button" class="btn btn-outline-brass open-reserve-btn" data-space="indoor">
+                  Book Table
+                </button>
+              </div>
+            </div>
+
+            <div class="menu-list-col">
+              <ul class="menu-list" id="menu-items-list"></ul>
+              <p class="menu-footnote">
+                Indicative dine-in &amp; aggregator menu pricing (INR) excluding applicable taxes.
+                Seasonal specials &amp; full bar list available at the table and via
+                <a href="http://zoma.to/r/21275972" target="_blank" rel="noopener noreferrer" class="inline-link">
+                  Zomato
+                </a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section (All 10 Real Photos + Lightbox) -->
+      <section id="gallery" class="section-light reveal-on-scroll">
+        <div class="container">
+          <div class="section-header-split">
+            <div>
+              <p class="section-kicker">Real Moments &amp; Spaces</p>
+              <h2 class="section-title">Inside CO.SO, from sunlit brunch to rooftop dusk.</h2>
+            </div>
+            <a
+              href="https://www.instagram.com/at_co.so/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-arrow-link"
+            >
+              <span>Follow @at_co.so</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+
+          <!-- Tier 1: 3 Landscape Architectural Spaces (3:2) -->
+          <div class="gallery-grid-3">
+            <button type="button" class="gallery-item" data-gallery-index="0">
+              <div class="image-frame aspect-3-2">
+                <img src="./assets/aistudio/IMG_6339_208bee12.jpeg" alt="CO.SO rooftop terrace at twilight with glowing lotus canopy and spiral staircase" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Sky Terrace &amp; Floral Canopy</span>
+                <span class="gallery-category">8th Floor Rooftop</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="1">
+              <div class="image-frame aspect-3-2">
+                <img src="./assets/aistudio/IMG_6341_2e3a72a8.jpeg" alt="Indoor dining room with walnut chairs, marble table, and botanical chandelier" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Timber &amp; Botanical Lounge</span>
+                <span class="gallery-category">Indoor Dining</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="2">
+              <div class="image-frame aspect-3-2">
+                <img src="./assets/aistudio/IMG_6340_5918a42c.jpeg" alt="Private dining salon with communal timber table and crystal chandeliers" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Moss-Stone Private Salon</span>
+                <span class="gallery-category">Private Dining</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Tier 2: 4 Portrait Culinary & Cocktail Shots (4:5) -->
+          <div class="gallery-grid-4">
+            <button type="button" class="gallery-item" data-gallery-index="3">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6342_cdc1bdb8.jpeg" alt="Citrus coupe cocktail beside bamboo dimsum baskets and herb skewers" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Citrus Coupe &amp; Dimsum</span>
+                <span class="gallery-category">Cocktails &amp; Bar</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="4">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6345_f347c7d0.jpeg" alt="Fresh burrata bowl with citrus, avocado, and roasted beetroot on Co.So menu" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Sunset Burrata Bowl</span>
+                <span class="gallery-category">Small Plates</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="5">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6346_ea90fd20.jpeg" alt="Co.So cocoa-dusted tiramisu, mango sushi roll, and mutton curry with paratha" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Tiramisu, Sushi &amp; Curry</span>
+                <span class="gallery-category">Signature Spread</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="6">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6347_00222f84.jpeg" alt="Khao Suey noodle bowl with lime and condiments on woven rattan table" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Burmese Khao Suey</span>
+                <span class="gallery-category">Mains</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Tier 3: 3 Portrait Table Spreads (4:5) -->
+          <div class="gallery-grid-3 gallery-tier-3">
+            <button type="button" class="gallery-item" data-gallery-index="7">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6343_45b03aaa.jpeg" alt="Thin crust mushroom and herb pizzas on rustic wood risers over Co.So menu" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">12-Inch Thin Crust Pizzas</span>
+                <span class="gallery-category">Wood-Fired Style</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="8">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6344_6e5b9dd1.jpeg" alt="Charred tikka skewers and cucumber cocktail by candlelight" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Candlelit Skewers &amp; Gin</span>
+                <span class="gallery-category">Evening Service</span>
+              </div>
+            </button>
+
+            <button type="button" class="gallery-item" data-gallery-index="9">
+              <div class="image-frame aspect-4-5">
+                <img src="./assets/aistudio/IMG_6348_9f7d6c5e.jpeg" alt="Guests enjoying eggs benedict, berry pancakes, avocado tartines, and spritzes" class="cover-image hover-zoom" loading="lazy" referrerpolicy="no-referrer" />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-title">Brunch, Tartines &amp; Spritz</span>
+                <span class="gallery-category">Daytime Socials</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews Section -->
+      <section id="reviews" class="section-stone reveal-on-scroll">
+        <div class="container">
+          <div class="section-header-split">
+            <div>
+              <p class="section-kicker">Guest Impressions</p>
+              <h2 class="section-title">Celebrated across Nagpur for atmosphere &amp; craft.</h2>
+            </div>
+
+            <div class="reviews-aggregate">
+              <div>
+                <p class="aggregate-score tabular-nums">
+                  <span class="star-mark" aria-hidden="true">&#9733;</span> 4.7 / 5
+                </p>
+                <p class="aggregate-meta tabular-nums">
+                  1,200+ verified guest ratings &middot; Google, Zomato &amp; Dineout
+                </p>
+              </div>
+              <a
+                href="https://share.google/7zByKP5f6Mawu7xJO"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-dark"
+              >
+                <span>Read on Google Maps</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="reviews-grid" id="reviews-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-invite">
+            <div>
+              <p class="section-kicker kicker-brass">Visit &amp; Reservations</p>
+              <h2 class="section-title title-light">Reserve your table above Mount Road.</h2>
+              <p class="footer-lead">
+                For sunset cocktails on the terrace, candlelit indoor dinners, or private salon
+                celebrations in Mohan Nagar, Nagpur&mdash;our reservations desk is open daily.
+              </p>
+            </div>
+
+            <div class="footer-cta-row">
+              <button type="button" class="btn btn-primary btn-lg open-reserve-btn" data-space="terrace">
+                Reserve a Table
+              </button>
+              <a
+                href="https://share.google/7zByKP5f6Mawu7xJO"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-brass btn-lg"
+              >
+                <span>Get Directions</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-details-col">
+            <div class="footer-cards-pair">
+              <div class="footer-card">
+                <div>
+                  <p class="footer-card-label">Location</p>
+                  <address class="footer-address">
+                    8th Floor, Sardar, Plot No. 8, Mount Road<br />
+                    Above Max Showroom, Mohan Nagar, Nagpur, Maharashtra 440001
+                  </address>
+                </div>
+                <button type="button" id="copy-address-btn" class="copy-address-btn">
+                  Copy full address
+                </button>
+              </div>
+
+              <div class="footer-card">
+                <div>
+                  <p class="footer-card-label">Direct Desk &amp; Social</p>
+                  <div class="footer-links-stack">
+                    <a href="tel:+917070407026" class="footer-contact-link tabular-nums">+91 70704 07026</a>
+                    <a href="https://www.instagram.com/at_co.so/" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                      Instagram &middot; @at_co.so &nearr;
+                    </a>
+                    <a href="http://zoma.to/r/21275972" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                      Zomato &middot; Full Listing &amp; Menu &nearr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Semantic HTML Table: Service Schedule & Seating -->
+            <div class="footer-card table-card">
+              <p class="footer-card-label">Service Schedule &amp; Seating</p>
+              <table class="schedule-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Zone</th>
+                    <th scope="col">Hours (Mon&ndash;Sun)</th>
+                    <th scope="col">Capacity</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Indoor Dining Room</td>
+                    <td class="tabular-nums">12:30 PM &ndash; 12:30 AM</td>
+                    <td class="tabular-nums">56 Guests</td>
+                  </tr>
+                  <tr>
+                    <td>Outdoor Sky Terrace</td>
+                    <td class="tabular-nums">12:30 PM &ndash; 12:30 AM</td>
+                    <td class="tabular-nums">80 Guests</td>
+                  </tr>
+                  <tr>
+                    <td>Private Dining Salon</td>
+                    <td class="tabular-nums">By Reservation</td>
+                    <td class="tabular-nums">10&ndash;18 Guests</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-brand">
+            <span class="brand-wordmark">CO.SO</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>Cocktails &amp; Socials, Nagpur</span>
+          </div>
+
+          <nav aria-label="Footer navigation" class="footer-nav">
+            <a href="#about">Story</a>
+            <a href="#spaces">Spaces</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+          </nav>
+
+          <p class="copyright">&copy; <span id="current-year">2026</span> CO.SO Nagpur. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Gallery viewer" hidden>
+      <div class="lightbox-dialog">
+        <div class="lightbox-top">
+          <div class="lightbox-heading">
+            <span id="lightbox-counter" class="lightbox-counter tabular-nums">01 / 10</span>
+            <span id="lightbox-title" class="lightbox-title">Sky Terrace</span>
+          </div>
+          <button type="button" id="lightbox-close" class="icon-close-btn" aria-label="Close gallery view">
+            &times;
+          </button>
+        </div>
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="lightbox-bottom">
+          <span id="lightbox-category" class="lightbox-category">CO.SO Nagpur</span>
+          <div class="lightbox-controls">
+            <button type="button" id="lightbox-prev" class="btn btn-outline-brass">&lsaquo; Previous</button>
+            <button type="button" id="lightbox-next" class="btn btn-outline-brass">Next &rsaquo;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div id="reserve-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title" hidden>
+      <div class="reserve-dialog">
+        <div class="reserve-header">
+          <div>
+            <p class="reserve-kicker">CO.SO Nagpur &middot; Table Request</p>
+            <h2 id="reserve-modal-title" class="reserve-title">Reserve Your Table</h2>
+          </div>
+          <button type="button" id="reserve-close" class="icon-close-btn icon-close-dark" aria-label="Close reservation dialog">
+            &times;
+          </button>
+        </div>
+
+        <!-- Form View -->
+        <form id="reserve-form" class="reserve-form" novalidate>
+          <div class="form-group">
+            <label class="form-label">Preferred Environment</label>
+            <div class="segment-grid-3" id="reserve-space-options">
+              <button type="button" class="segment-btn" data-reserve-space="indoor">Indoor Dining Room</button>
+              <button type="button" class="segment-btn is-selected" data-reserve-space="terrace">Outdoor Sky Terrace</button>
+              <button type="button" class="segment-btn" data-reserve-space="private">Private Dining Salon</button>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="reserve-date" class="form-label">Date</label>
+              <input type="date" id="reserve-date" class="form-input tabular-nums" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Party Size</label>
+              <div class="segment-grid-2" id="reserve-party-options">
+                <button type="button" class="segment-btn is-selected" data-party="2 Guests">2 Guests</button>
+                <button type="button" class="segment-btn" data-party="4 Guests">4 Guests</button>
+                <button type="button" class="segment-btn" data-party="6 Guests">6 Guests</button>
+                <button type="button" class="segment-btn" data-party="8+ Guests">8+ Guests</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Seating Time</label>
+            <div class="segment-grid-6" id="reserve-time-options">
+              <button type="button" class="segment-btn" data-time="1:00 PM">1:00 PM</button>
+              <button type="button" class="segment-btn" data-time="2:30 PM">2:30 PM</button>
+              <button type="button" class="segment-btn" data-time="7:30 PM">7:30 PM</button>
+              <button type="button" class="segment-btn is-selected" data-time="8:30 PM">8:30 PM</button>
+              <button type="button" class="segment-btn" data-time="9:30 PM">9:30 PM</button>
+              <button type="button" class="segment-btn" data-time="10:30 PM">10:30 PM</button>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="reserve-name" class="form-label">Full Name</label>
+              <input type="text" id="reserve-name" class="form-input" placeholder="Aarav Deshmukh" required />
+            </div>
+            <div class="form-group">
+              <label for="reserve-phone" class="form-label">Phone Number</label>
+              <input type="tel" id="reserve-phone" class="form-input tabular-nums" placeholder="+91 98230 00000" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="reserve-notes" class="form-label">Special Requests (Optional)</label>
+            <input type="text" id="reserve-notes" class="form-input" placeholder="Birthday table, terrace corner, or dietary preferences" />
+          </div>
+
+          <p id="reserve-error" class="form-error" role="alert" hidden></p>
+
+          <div class="form-footer">
+            <span class="form-hint">8th Floor, Mount Rd, Mohan Nagar</span>
+            <button type="submit" class="btn btn-dark btn-lg">Confirm Request</button>
+          </div>
+        </form>
+
+        <!-- Confirmation View -->
+        <div id="reserve-confirmation" class="reserve-confirmation" hidden>
+          <div class="confirmation-box">
+            <div class="confirmation-ref-row">
+              <span>Reference Code</span>
+              <strong id="confirm-ref-code" class="tabular-nums">COSO-1000</strong>
+            </div>
+            <div class="confirmation-grid">
+              <div>
+                <span class="confirm-label">Guest</span>
+                <span id="confirm-name" class="confirm-val"></span>
+              </div>
+              <div>
+                <span class="confirm-label">Party Size</span>
+                <span id="confirm-party" class="confirm-val tabular-nums"></span>
+              </div>
+              <div>
+                <span class="confirm-label">Environment</span>
+                <span id="confirm-space" class="confirm-val"></span>
+              </div>
+              <div>
+                <span class="confirm-label">Date &amp; Time</span>
+                <span id="confirm-datetime" class="confirm-val tabular-nums"></span>
+              </div>
+            </div>
+          </div>
+
+          <p class="confirm-note">
+            Your table request has been recorded. For immediate large-group requests or private salon
+            tastings, reach our host desk directly at
+            <a href="tel:+917070407026" class="inline-dark-link tabular-nums">+91 70704 07026</a>.
+          </p>
+
+          <div class="confirm-actions">
+            <button type="button" id="copy-booking-btn" class="btn btn-outline-dark">Copy Details</button>
+            <div class="confirm-actions-right">
+              <button type="button" id="new-booking-btn" class="text-btn">New Booking</button>
+              <button type="button" id="done-booking-btn" class="btn btn-dark">Done</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
